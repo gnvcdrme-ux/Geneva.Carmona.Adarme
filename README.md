@@ -29,7 +29,7 @@
 
   <!-- Hero -->
   <header class="text-center pt-32 pb-20" id="hero">
-    <img src="https://drive.google.com/file/d/1lZl2kbpcAo6O3N3CD2Hg1-n_yCYZ7MUR/view?usp=drive_link" alt="https://drive.google.com/file/d/1lZl2kbpcAo6O3N3CD2Hg1-n_yCYZ7MUR/view?usp=drive_link" class="mx-auto w-40 h-40 rounded-full shadow-lg border-4 border-purple-600" data-aos="zoom-in">
+    <img src="https://drive.google.com/drive/u/0/home" alt="https://drive.google.com/drive/u/0/home" class="mx-auto w-40 h-40 rounded-full shadow-lg border-4 border-purple-600" data-aos="zoom-in">
     <h1 class="text-5xl font-extrabold mt-6 bg-gradient-to-r from-purple-400 to-pink-500 bg-clip-text text-transparent" data-aos="fade-up">Geneva Adarme</h1>
     <p class="text-lg text-gray-300 mt-4" data-aos="fade-up" data-aos-delay="200"> Baliuag, Bulacan 3006, Philippines </p>
 <p class="text-lg text-gray-300 mt-4" data-aos="fade-up" data-aos-delay="200"> Software Engineer </p>
